@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inscrição para Cursos EAD - Gratuitos</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fonte Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h1>Inscrição para Cursos EAD - Gratuitos<optgroup></optgroup></h1>
+
+        <p>
+            Invista no seu futuro com cursos online
+            desenvolvidos para preparar você para o mercado de trabalho.
+        </p>
+
+        <button id="btnSaibaMais">
+            Inscreva-se Agora
+        </button>
+
+    </header>
+
+    <!-- ================= BENEFÍCIOS ================= -->
+
+    <section class="beneficios">
+
+        <h2>Por que estudar conosco?</h2>
+
+        <ul>
+
+            <li>
+                <button class="btn-beneficio" onclick="mostrarProfessor()">
+             🎓 Professores Especializados
+                </button>
+            </li>
+
+            <li>
+                <button class="btn-beneficio" onclick="mostrarMaterial()">
+                 📚 Material Didático Incluso
+                </button>
+            </li>
+
+            <li>
+                <button class="btn-beneficio" onclick="mostrarCertificado()">
+                🏆 Certificado de Conclusão</li>
+                </button>
+                
+
+            <li>
+                <button class="btn-beneficio" onclick="mostrarPreparacao()">
+                💼 Mercado de trabalho
+                </button>
+                </li>
+
+        </ul>
+
+    </section>
+
+    <!-- ================= CURSOS ================= -->
+
+    <section>
+
+        <h2>Cursos Disponíveis</h2>
+
+        <div class="beneficios">
+
+            <ul>
+
+                <li>💻 Aplicando a Inteligência Artificial no dia a dia</li>
+
+                <li>🤖 Desvendando as tecnologias digitais</li>
+
+                <li>⚡Introdução à edição de imagens</li>
+
+                <li>⚙️ Segurança na Web</li>
+
+                <li>📊 Como utilizar a Inteligência Artificial no trabalho e na vida</li>
+
+                <li>🎨 Trabalho Inteligente com Microsoft 365 e Copilot</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FORMULÁRIO ================= -->
+
+    <section>
+
+        <h2>Formulário de Inscrição</h2>
+
+        <form id="formulario">
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome Completo"
+                required>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="E-mail"
+                required>
+
+            <input
+                type="text"
+                id="cep"
+                placeholder="CEP"
+                maxlength="9"
+                required>
+
+            <input
+                type="text"
+                id="logradouro"
+                placeholder="Endereço">
+
+            <input
+                type="text"
+                id="cidade"
+                placeholder="Cidade">
+
+            <input
+                type="text"
+                id="estado"
+                placeholder="Estado">
+
+            <select required>
+
+                <option value="">Selecione um curso</option>
+
+                <option>Aplicando a Inteligência Artificial no dia a dia</option>
+
+                <option>Desvendando as tecnologias digitais</option>
+
+                <option>Introdução à edição de imagens</option>
+
+                <option>Segurança na Web</option>
+
+                <option>Como utilizar Intelogência Artificial no trabalho e na vida</option>
+
+                <option>Trabalho inteligente com Microsoft 365 e Copilot</option>
+
+            </select>
+            
+            <textarea
+                rows="5"
+                placeholder="Mensagem (Opcional)">
+            </textarea>
+
+            <button type="submit">
+                Enviar Inscrição
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+
+    <section class="contato">
+
+        <h2>Contato</h2>
+
+        <p>📍 Porto Alegre - RS</p>
+
+        <p>📞 (51) 3333-0000</p>
+
+        <p>📧 cursos@escola.com.br</p>
+
+    </section>
+
+    <!-- ================= RODAPÉ ================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 - Landing Page de Inscrição para Cursos
+
+        </p>
+
+        <p>
+
+            Desenvolvido por Raquel dos Santos
+
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
